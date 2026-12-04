@@ -1,0 +1,36 @@
+TÓM TẮT NHANH V7 (Line Follower)
+
+1) Tâm line (centroid) và error
+- Ảnh ROI -> lọc màu -> nhị phân -> tìm contour lớn nhất (best_cnt).
+- cv2.moments(best_cnt) tính các moment hình học.
+- M00: diện tích; M10: tổng theo trục x.
+- Cx = M10/M00. Error = Cx - W/2 (tính trên ROI nhỏ rồi quy đổi lại bằng ROI_SCALE).
+
+2) Ý nghĩa biến chính
+- best_cnt: contour tốt nhất (đầu vào của moments).
+- cx: tọa độ tâm vạch theo trục x (chủ yếu để hiển thị).
+- error: sai số lệch tâm (giá trị chính dùng cho điều khiển).
+
+3) Chuẩn hóa error
+- e_near = error_px / (roi_w/2), giới hạn trong [-1, 1].
+- e_far = lỗi chuẩn hóa từ ROI xa (nhìn trước cua).
+
+4) Trộn lỗi
+- e_cmd: lỗi cuối cùng đưa vào PID.
+- e_cmd được tạo bằng trộn e_near + e_far (hoặc smart steering).
+
+5) PID + Feedforward
+- u_pid = Kp * e_cmd + Kd * filtered_derivative.
+- u_ff = Kff * e_cmd.
+- u_total = u_pid + u_ff.
+
+6) Từ PID đến servo
+- u_total -> lọc (low-pass), giới hạn tốc độ lái, deadband -> steer_raw.
+- steer_raw -> steer_cmd -> gửi qua serial tới Arduino.
+
+7) Vai trò self
+- self là đối tượng hiện tại trong class.
+- self.filtered_derivative là biến của đối tượng để lưu đạo hàm đã lọc.
+
+Tóm tắt luồng chính:
+ROI -> contours -> moments -> Cx -> error -> e_near/e_far -> e_cmd -> PID+FF -> steer_cmd -> Arduino/servo

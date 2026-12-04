@@ -1,0 +1,93 @@
+{
+  "source": "Code and media supplied by Nguyen Thai Vinh",
+  "files": [
+    {
+      "original_path": "guion2_ai_v7_fullframe_fix.py",
+      "repository_path": "src/raspberry_pi/guion2_ai_v7_fullframe_fix.py",
+      "bytes": 58169,
+      "sha256": "2767f1afb398d2cb67fbcfd524cf57095bb22f709583d594136d7d4667a93141"
+    },
+    {
+      "original_path": "arduinov2.ino",
+      "repository_path": "src/arduino/arduinov2/arduinov2.ino",
+      "bytes": 10710,
+      "sha256": "be6f7fa16063072bb563f9f4535477a8cd9c11c467e71c8fdf07551b408a2876"
+    },
+    {
+      "original_path": "fileon.py",
+      "repository_path": "archive/python/fileon.py",
+      "bytes": 55180,
+      "sha256": "db85f74a18b2145e8142dc645527c7cca1a7acc8a2c29f3d5d7233da15d169d0"
+    },
+    {
+      "original_path": "arduino.ino",
+      "repository_path": "archive/arduino/root/arduino.ino",
+      "bytes": 10160,
+      "sha256": "0bd7caa3e1d6557bf4fefd6deba8ca753e53bdcf0ce714ed129897d0a8ac6a46"
+    },
+    {
+      "original_path": "arduino/arduino.ino",
+      "repository_path": "archive/arduino/subfolder/arduino/arduino.ino",
+      "bytes": 9876,
+      "sha256": "af9dadff219d663c1f04472c27d555cb4b3f5e5be336568471dba8bd458cbc75"
+    },
+    {
+      "original_path": "best_float16.tflite",
+      "repository_path": "models/traffic_light/best_float16.tflite",
+      "bytes": 22410595,
+      "sha256": "1822dc5e201de2855d57f47a0370841ec73af9fa9973f9a0636f10cf25b2a884",
+      "distribution": "github_release_asset",
+      "release_asset_url": "https://github.com/jokiNTV/xe-tu-hanh-do-line/releases/download/models-v1/best_float16.tflite"
+    },
+    {
+      "original_path": "metadata.yaml",
+      "repository_path": "models/traffic_light/metadata.yaml",
+      "bytes": 496,
+      "sha256": "e6d067270c83239f9977ba7f0b43ebc844d8c548727e9cb5c953af34d70d4ba9"
+    },
+    {
+      "original_path": "models_upslow_float32.tflite",
+      "repository_path": "models/signs/models_upslow_float32.tflite",
+      "bytes": 44611559,
+      "sha256": "562fa15052bb691d065717767cee84ae0331c8e088ab1b486aa61ef532912401",
+      "distribution": "github_release_asset",
+      "release_asset_url": "https://github.com/jokiNTV/xe-tu-hanh-do-line/releases/download/models-v1/models_upslow_float32.tflite"
+    },
+    {
+      "original_path": "bienbaodata.yaml",
+      "repository_path": "models/signs/bienbaodata.yaml",
+      "bytes": 247,
+      "sha256": "4b4d4e00edadd69be9d2c27e0893aea29888769a07dd02cac97c694d59f86f91"
+    },
+    {
+      "original_path": "tom_tat_hoc_file_v7.txt",
+      "repository_path": "archive/notes/tom_tat_hoc_file_v7.txt",
+      "bytes": 1511,
+      "sha256": "2676f27c3be76328e1ddcd7b218962338bbad318271c66f3ee8bdda6031c7598"
+    },
+    {
+      "original_path": "1796413175496_269012804973618980_4436779145124376589(1).mp4",
+      "repository_path": "media/videos/chay-sa-ban-01.mp4",
+      "bytes": 4562512,
+      "sha256": "ed1a332f04c38f55583b97036b758972c377f071ac94409472da96ac3923df2c"
+    },
+    {
+      "original_path": "1796413175471_269012804973618980_4436779145124376589(1).mp4",
+      "repository_path": "media/videos/chay-sa-ban-02.mp4",
+      "bytes": 3511857,
+      "sha256": "6ab67c6ad18951f3bf926eab6a9bc136165cd6e9fb9b296aa9aedb7918022d18"
+    },
+    {
+      "original_path": "1796413781269_269012804973618980_4436779145124376589.mp4",
+      "repository_path": "media/videos/archive/thu-nhan-dien-den.mp4",
+      "bytes": 2546309,
+      "sha256": "4579096f0082ab9b720176ab9ea24427f3170523fc2c70d0861ec3a11069e9a5"
+    },
+    {
+      "original_path": "1796413781284_269012804973618980_4436779145124376589_ab8af9a89618b7a885efa99745910bd2.webp",
+      "repository_path": "media/images/giao-dien-hai-roi.webp",
+      "bytes": 132586,
+      "sha256": "3d1a61f8f132e6a56458247ab1e7e494324202c40582cfc3db9a510aebc543b3"
+    }
+  ]
+}

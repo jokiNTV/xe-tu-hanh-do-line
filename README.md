@@ -46,7 +46,7 @@ Phần này nằm trong các hàm `_process_roi()`, `_update_video()`, `predict_
 ## Biển báo và vật cản
 
 - Mô hình biển báo có hai nhãn `slow` và `up`; kết quả nhận diện được nối với logic điều chỉnh tốc độ.
-- Mô hình được triển khai ở dạng `.tflite`. Tệp cấu hình dữ liệu đi kèm còn trong `models/signs/`; bộ lưu trữ không có notebook huấn luyện hoặc tập ảnh train/validation.
+- Mô hình được triển khai ở dạng `.tflite`; hai tệp trọng số gốc được tải từ [Releases](https://github.com/jokiNTV/xe-tu-hanh-do-line/releases/tag/models-v1). Xem [hướng dẫn tải mô hình](models/README.md). Tệp cấu hình dữ liệu đi kèm còn trong `models/signs/`; bộ lưu trữ không có notebook huấn luyện hoặc tập ảnh train/validation.
 - Firmware đặt ngưỡng siêu âm `STOP_DISTANCE_CM = 30.0`. Đây là ngưỡng phát hiện được cấu hình, không phải số đo bảo đảm khoảng cách phanh thực tế.
 - Nhánh nhận diện đèn vẫn còn trong mã nguồn và cần được phân biệt với chức năng đang giới thiệu. Bản đã loại bỏ hoàn toàn nhánh đèn không có trong bộ tệp được lưu trữ này.
 
@@ -63,8 +63,7 @@ Xem [hướng dẫn thiết lập](docs/setup.md) để kiểm tra thư viện, 
 | --- | --- |
 | `src/raspberry_pi/` | Chương trình chính, xử lý ảnh và giao diện. |
 | `src/arduino/arduinov2/` | Firmware Arduino được xác nhận sử dụng. |
-| `models/signs/` | Mô hình biển báo và cấu hình dữ liệu đi kèm. |
-| `models/traffic_light/` | Mô hình và metadata của nhánh thử nghiệm đèn còn trong code. |
+| `models/` | Hướng dẫn tải hai mô hình gốc từ Releases, cấu hình dữ liệu và metadata đi kèm. |
 | `media/` | Ảnh và video gốc. |
 | `archive/` | Các phiên bản khác và ghi chú học tập, tách khỏi cặp tệp chính. |
 | `docs/` | Hướng dẫn thiết lập, bản đồ mã nguồn, giới hạn và SHA-256 các tệp gốc. |

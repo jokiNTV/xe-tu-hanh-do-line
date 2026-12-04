@@ -1,0 +1,26 @@
+description: Ultralytics best model trained on /content/traffic-light-1/data.yaml
+author: Ultralytics
+date: '2025-12-28T05:50:21.346535'
+version: 8.3.241
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 320
+- 320
+names:
+  0: green-lights
+  1: red-lights
+  2: traffic-lights
+  3: turn-left
+  4: turn-right
+  5: yellow-lights
+args:
+  batch: 1
+  fraction: 1.0
+  half: true
+  int8: false
+  nms: true
+channels: 3
